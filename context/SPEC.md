@@ -31,7 +31,7 @@ Troque apenas: `<title>`, link ativo da nav, breadcrumb, cores da trilha, `data-
 | T4 | amber | `#fbbf24` (claro `#fde68a`) | `#2a1d06` | Riscos ocultos |
 | T5 | teal | `#2dd4bf` (claro `#99f6e4`) | `#0a2422` | Resultado |
 
-Ciano `#38bdf8` êÂ© sempre a cor secundêÂ¡ria dos SVGs. BotêÂ£o sêÂ³lido: `bg-<cor>-600 hover:bg-<cor>-500 text-white`.
+Ciano `#697B93` êÂ© sempre a cor secundêÂ¡ria dos SVGs. BotêÂ£o sêÂ³lido: `bg-<cor>-600 hover:bg-<cor>-500 text-white`.
 Nav: link da trilha ativa = `text-<cor>-400 bg-<cor>-500/10` e `href="index.html"`; demais = `text-neutral-400 hover:text-<cor>-400 hover:bg-<cor>-500/10 transition-colors` com `href="../trilhaN/index.html"`.
 
 ## Regras de cada mêÂ³dulo (checklist)
