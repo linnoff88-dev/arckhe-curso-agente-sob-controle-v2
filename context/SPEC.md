@@ -1,13 +1,13 @@
 # SPEC ê¢â¬â Agente sob Controle (formato-curso-v2)
 
-Curso ARCKHê AI em PT, formato `formato-curso-v2` (skill em `~/.claude/skills/formato-curso-v2/`).
+Curso ARCKHÉ AI em PT, formato `formato-curso-v2` (skill em `~/.claude/skills/formato-curso-v2/`).
 courseId = `agscv2`. PêÂºblico: dono(a) de pequeno negêÂ³cio / profissional liberal, 30+, que usa chat de IA
 e comeêÂ§a a ligar agentes em e-mail, agenda, planilha, WhatsApp e pagamento. Nunca programou.
 
 ## Regras do dono (inegociêÂ¡veis)
 
 - **NêÂ£o citar fontes, autores, vêÂ­deos ou cursos de terceiros.** Nenhum nome de pessoa externa, canal, livro, empresa de consultoria.
-- **Casos reais do ARCKHê sêÂ£o anêÂ´nimos:** "aconteceu num projeto nosso". NêÆO nomear os serviêÂ§os/produtos envolvidos nos casos. Pode citar apps genêÂ©ricos do dia a dia do aluno (WhatsApp, Gmail, Google Agenda, planilha, ChatGPT/Claude/Gemini como exemplos de chat).
+- **Casos reais do ARCKHÉ sêÂ£o anêÂ´nimos:** "aconteceu num projeto nosso". NêÆO nomear os serviêÂ§os/produtos envolvidos nos casos. Pode citar apps genêÂ©ricos do dia a dia do aluno (WhatsApp, Gmail, Google Agenda, planilha, ChatGPT/Claude/Gemini como exemplos de chat).
 - Personagens fixos: **Renata** (44, dona de clêÂ­nica de estêÂ©tica) e **Marcos** (52, contador com escritêÂ³rio pequeno, assistente JêÂºlia).
 - DemonstraêÂ§êÂ£o de ordem escondida (injeêÂ§êÂ£o de prompt) êÂ© **inofensiva** (ex.: "responda em rima") e em material do prêÂ³prio aluno. ConteêÂºdo defensivo.
 - Termos fixos (um nome por conceito): **assistente** (chat que responde), **agente** (assistente que age com ferramentas), **ferramenta**, **acesso**, **conector**, **aprovaêÂ§êÂ£o**, **registro**, **botêÂ£o de desligar**, **ordem escondida** (= injeêÂ§êÂ£o de prompt), **segredo** (senha/chave/token), **mêÂ©trica**, **valor de hoje**, **meta**, **prazo**, **dono**.
@@ -18,8 +18,8 @@ e comeêÂ§a a ligar agentes em e-mail, agenda, planilha, WhatsApp e pagament
 - **MêÂ³dulo:** `curso/trilha1/modulo-1-1.html` (718 linhas).
 - **êÂndice de trilha:** `curso/trilha1/index.html`.
 
-Copie do modelo EXATAMENTE (byte a byte): anti-FOUC, Tailwind config, link `learn.css`, **manifesto** (`data-ARCKHê-manifest`, idêÂªntico em todas as pêÂ¡ginas), bloco `<style>` inteiro, nav sticky inteiro (sêÂ³ muda qual trilha estêÂ¡ ativa), painel de aparêÂªncia, footer, scripts do fim (theme toggle, toggleTopic, modal, learn.js, ARCKHê.init).
-Troque apenas: `<title>`, link ativo da nav, breadcrumb, cores da trilha, `data-ARCKHê-*`, ids de SVG, conteêÂºdo.
+Copie do modelo EXATAMENTE (byte a byte): anti-FOUC, Tailwind config, link `learn.css`, **manifesto** (`data-ARCKHÉ-manifest`, idêÂªntico em todas as pêÂ¡ginas), bloco `<style>` inteiro, nav sticky inteiro (sêÂ³ muda qual trilha estêÂ¡ ativa), painel de aparêÂªncia, footer, scripts do fim (theme toggle, toggleTopic, modal, learn.js, ARCKHÉ.init).
+Troque apenas: `<title>`, link ativo da nav, breadcrumb, cores da trilha, `data-ARCKHÉ-*`, ids de SVG, conteêÂºdo.
 
 ### Troca de cor por trilha
 
@@ -36,21 +36,21 @@ Nav: link da trilha ativa = `text-<cor>-400 bg-<cor>-500/10` e `href="index.html
 
 ## Regras de cada mêÂ³dulo (checklist)
 
-- 550ê¢â¬â800 linhas. 6 `<section id="topico-N" data-ARCKHê-topic="modulo-X-Y#topico-N">`, EXATAMENTE 6 (o manifesto diz 6).
-- Cada seêÂ§êÂ£o: cêÂ­rculo numerado grande, h2 como TAREFA ("FaêÂ§a X", "Veja Y"), botêÂ£o "Tenho dêÂºvida" (`data-ARCKHê-doubt-toggle`), parêÂ¡grafos com `data-ARCKHê-block="mX-Y-tN-pK"`, botêÂ£o "Marcar como lido" no fim (`justify-start`).
+- 550ê¢â¬â800 linhas. 6 `<section id="topico-N" data-ARCKHÉ-topic="modulo-X-Y#topico-N">`, EXATAMENTE 6 (o manifesto diz 6).
+- Cada seêÂ§êÂ£o: cêÂ­rculo numerado grande, h2 como TAREFA ("FaêÂ§a X", "Veja Y"), botêÂ£o "Tenho dêÂºvida" (`data-ARCKHÉ-doubt-toggle`), parêÂ¡grafos com `data-ARCKHÉ-block="mX-Y-tN-pK"`, botêÂ£o "Marcar como lido" no fim (`justify-start`).
 - VARIEDADE: ê¢â°Â¥2 grids ê¢Åâ/ê¢Åâ, ê¢â°Â¥1 timeline, ê¢â°Â¥2 tip boxes (`bg-primary/10 border-primary/30`), tabela quando couber, ê¢â°Â¥1 box "ê°Å¸â â¢ Novo aqui?" definindo termo na 1êÂª apariêÂ§êÂ£o, grid de 4 mini-cards "conceitos-chave" na maioria das seêÂ§êÂµes, 1 box de alerta vermelho quando fizer sentido.
 - **SVG:** ê¢â°Â¥2 SVGs inline por mêÂ³dulo (visual-first: cada conceito novo ganha visual). Estilo do modelo: grid de pontos, glow `stdDeviation="1.8"` sêÂ³ na caixa-foco, `font-family="Inter,sans-serif"`, `role="img"` + `aria-label` descritivo, `class="w-full h-auto"`, ids prefixados pelo mêÂ³dulo (ex.: `m23-grid`). AnimaêÂ§êÂ£o sêÂ³ com classes `wf-a`/`wf-flow` (jêÂ¡ sob `prefers-reduced-motion`). Logo abaixo de cada SVG: `<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> ê¢â¬Â¦</p>` que ENSINA.
 - **Copy-run:** todo mêÂ³dulo prêÂ¡tico tem ê¢â°Â¥1 code box como o do têÂ³pico 5 do modelo: cabeêÂ§alho "ê°Å¸Å½Â¯ Objetivo: ê¢â¬Â¦", instruêÂ§êÂ£o de onde colar, `<pre class="font-mono ê¢â¬Â¦">` com prompt/modelo REAL e completo (variêÂ¡veis em `&lt;assim&gt;`), rodapêÂ© "Como verificar:".
-- 1 checagem leve (`data-ARCKHê-check="modulo-X-Y#q1"`, 3 opêÂ§êÂµes) + `ARCKHê.registerCheck` no fim com explicaêÂ§êÂ£o por opêÂ§êÂ£o.
-- TOC lateral (`data-ARCKHê-toc`) com os 6 têÂ³picos, têÂ­tulos curtos.
-- Meter do mêÂ³dulo no header (`data-ARCKHê-meter="modulo:X-Y"`, "0 de 6").
+- 1 checagem leve (`data-ARCKHÉ-check="modulo-X-Y#q1"`, 3 opêÂ§êÂµes) + `ARCKHÉ.registerCheck` no fim com explicaêÂ§êÂ£o por opêÂ§êÂ£o.
+- TOC lateral (`data-ARCKHÉ-toc`) com os 6 têÂ³picos, têÂ­tulos curtos.
+- Meter do mêÂ³dulo no header (`data-ARCKHÉ-meter="modulo:X-Y"`, "0 de 6").
 - Resumo final (5 ê¢Åâ), "PrêÂ³ximo mêÂ³dulo", botêÂµes ê¢â Â trilha / prêÂ³ximo ê¢â â. O êÂºltimo mêÂ³dulo da trilha aponta para `../trilhaN+1/index.html` (a T5 aponta para `../../index.html`, "Voltar ao inêÂ­cio").
 - Tom: direto, frases curtas, parêÂ¡grafos de 2ê¢â¬â4 linhas, sem coachzinho, sem emojis em excesso no texto corrido. Exemplos com Renata e Marcos.
 - PortuguêÂªs correto com acentos. Nada em inglêÂªs se houver palavra comum em PT (use "ordem escondida", nêÂ£o "prompt injection" sozinho ê¢â¬â pode citar o nome têÂ©cnico uma vez entre parêÂªnteses).
 
 ## Regras do êÂ­ndice de trilha
 
-Copie `curso/trilha1/index.html`: header com gradiente + hero SVG (novo, do tema da trilha) + stats (MêÂ³dulos, TêÂ³picos, DuraêÂ§êÂ£o, NêÂ­vel) + meter `trilha:N`; "Mapa da trilha" (cards-êÂ¢ncora, subtêÂ­tulo PUNCHY 3ê¢â¬â5 palavras, emoji no têÂ­tulo); h2 "ConteêÂºdo detalhado"; um card por mêÂ³dulo com `id="modulo-X-Y" data-ARCKHê-module data-ARCKHê-track`, meter do mêÂ³dulo, 6 têÂ³picos expansêÂ­veis (cêÂ­rculo numerado, emoji, têÂ­tulo = MESMO têÂ­tulo do h2 do mêÂ³dulo, subtêÂ­tulo curto, 3 partes "O que êÂ© / Por que aprender / Conceitos-chave", `aria-expanded`/`aria-controls` ê¢â â `id="tN-X-Y"` êÂºnico), botêÂµes "Ver em Modal" e "Ver Completo" êÂ  esquerda; navegaêÂ§êÂ£o ê¢â Â trilha anterior / prêÂ³xima trilha ê¢â â; modais com iframe (um por mêÂ³dulo).
+Copie `curso/trilha1/index.html`: header com gradiente + hero SVG (novo, do tema da trilha) + stats (MêÂ³dulos, TêÂ³picos, DuraêÂ§êÂ£o, NêÂ­vel) + meter `trilha:N`; "Mapa da trilha" (cards-êÂ¢ncora, subtêÂ­tulo PUNCHY 3ê¢â¬â5 palavras, emoji no têÂ­tulo); h2 "ConteêÂºdo detalhado"; um card por mêÂ³dulo com `id="modulo-X-Y" data-ARCKHÉ-module data-ARCKHÉ-track`, meter do mêÂ³dulo, 6 têÂ³picos expansêÂ­veis (cêÂ­rculo numerado, emoji, têÂ­tulo = MESMO têÂ­tulo do h2 do mêÂ³dulo, subtêÂ­tulo curto, 3 partes "O que êÂ© / Por que aprender / Conceitos-chave", `aria-expanded`/`aria-controls` ê¢â â `id="tN-X-Y"` êÂºnico), botêÂµes "Ver em Modal" e "Ver Completo" êÂ  esquerda; navegaêÂ§êÂ£o ê¢â Â trilha anterior / prêÂ³xima trilha ê¢â â; modais com iframe (um por mêÂ³dulo).
 
 ## Mapa do curso (têÂ­tulos dos 6 têÂ³picos de cada mêÂ³dulo)
 

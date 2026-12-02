@@ -3,8 +3,8 @@
 Curso "Agente sob Controle" no formato `formato-curso-v2` (5 trilhas, 11 mêÂ³dulos êâ 6 têÂ³picos). SêÂ³ PT. courseId `agscv2`.
 
 - Regras e mapa do conteêÂºdo: `context/SPEC.md`. MêÂ³dulo-modelo: `curso/trilha1/modulo-1-1.html`.
-- O manifesto `data-ARCKHê-manifest` êÂ© idêÂªntico em TODAS as pêÂ¡ginas; `topics` = nêÂº real de `data-ARCKHê-topic` do mêÂ³dulo. Mudou um mêÂ³dulo ê¢â â atualizar o manifesto em todas.
-- Regra do dono: **nêÂ£o citar fontes, autores nem vêÂ­deos de terceiros**. Casos do ARCKHê anêÂ´nimos, sem nome de serviêÂ§o.
+- O manifesto `data-ARCKHÉ-manifest` êÂ© idêÂªntico em TODAS as pêÂ¡ginas; `topics` = nêÂº real de `data-ARCKHÉ-topic` do mêÂ³dulo. Mudou um mêÂ³dulo ê¢â â atualizar o manifesto em todas.
+- Regra do dono: **nêÂ£o citar fontes, autores nem vêÂ­deos de terceiros**. Casos do ARCKHÉ anêÂ´nimos, sem nome de serviêÂ§o.
 - Sem API externa sem autorizaêÂ§êÂ£o explêÂ­cita.
 - Conta git: `linnoff88-dev <linnoff88-dev@gmail.com>`. Publicar = push; GitHub Pages serve da raiz (main).
 - VersêÂ£o anterior (v6.2): `~/projetos/curso-agente-sob-controle` ê¢â¬â nêÂ£o mexer nela a partir daqui.
