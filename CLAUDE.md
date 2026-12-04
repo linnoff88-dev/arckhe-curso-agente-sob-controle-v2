@@ -1,13 +1,13 @@
-# CLAUDE.md ê¢â¬â curso-agente-sob-controle-v2
+# CLAUDE.md — curso-agente-sob-controle-v2
 
-Curso "Agente sob Controle" no formato `formato-curso-v2` (5 trilhas, 11 mêÂ³dulos êâ 6 têÂ³picos). SêÂ³ PT. courseId `agscv2`.
+Curso "Agente sob Controle" no formato `formato-curso-v2` (5 trilhas, 11 módulos × 6 tópicos). Só PT. courseId `agscv2`.
 
-- Regras e mapa do conteêÂºdo: `context/SPEC.md`. MêÂ³dulo-modelo: `curso/trilha1/modulo-1-1.html`.
-- O manifesto `data-ARCKHÉ-manifest` êÂ© idêÂªntico em TODAS as pêÂ¡ginas; `topics` = nêÂº real de `data-ARCKHÉ-topic` do mêÂ³dulo. Mudou um mêÂ³dulo ê¢â â atualizar o manifesto em todas.
-- Regra do dono: **nêÂ£o citar fontes, autores nem vêÂ­deos de terceiros**. Casos do ARCKHÉ anêÂ´nimos, sem nome de serviêÂ§o.
-- Sem API externa sem autorizaêÂ§êÂ£o explêÂ­cita.
+- Regras e mapa do conteúdo: `context/SPEC.md`. Módulo-modelo: `curso/trilha1/modulo-1-1.html`.
+- O manifesto `data-ARCKHÉ-manifest` é idêntico em TODAS as páginas; `topics` = nº real de `data-ARCKHÉ-topic` do módulo. Mudou um módulo → atualizar o manifesto em todas.
+- Regra do dono: **não citar fontes, autores nem vídeos de terceiros**. Casos do ARCKHÉ anônimos, sem nome de serviço.
+- Sem API externa sem autorização explícita.
 - Conta git: `linnoff88-dev <linnoff88-dev@gmail.com>`. Publicar = push; GitHub Pages serve da raiz (main).
-- VersêÂ£o anterior (v6.2): `~/projetos/curso-agente-sob-controle` ê¢â¬â nêÂ£o mexer nela a partir daqui.
+- Versão anterior (v6.2): `~/projetos/curso-agente-sob-controle` — não mexer nela a partir daqui.
 
 ## Self-learning
 
@@ -15,4 +15,4 @@ When I correct you, or you catch yourself making a mistake: before continuing, a
 
 ## Lessons
 
-- Antes de disparar agentes paralelos que copiam de um arquivo-modelo, congelar o modelo (nenhum agente edita ele) e mandar cortar por marcador de texto, nunca por nêÂºmero de linha.
+- Antes de disparar agentes paralelos que copiam de um arquivo-modelo, congelar o modelo (nenhum agente edita ele) e mandar cortar por marcador de texto, nunca por número de linha.

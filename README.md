@@ -25,14 +25,14 @@ Para quem tem um pequeno negócio e começa a usar agentes de IA: escolher o pro
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-curso-agente-sob-controle-v2/cursos/305-agente-sob-controle-v2-use-agentes-de-ia-sem-se-queimar/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-agente-sob-controle-v2/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-agente-sob-controle-v2/cursos/)
+- [Ficha deste curso](https://linnoff88-dev.github.io/arckhe-curso-agente-sob-controle-v2/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-agente-sob-controle-v2/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-agente-sob-controle-v2/)
 
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-agente-sob-controle-v2/cursos/305-agente-sob-controle-v2-use-agentes-de-ia-sem-se-queimar/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-agente-sob-controle-v2/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-agente-sob-controle-v2/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-agente-sob-controle-v2/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-agente-sob-controle-v2/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-agente-sob-controle-v2/)
 <!-- /arckhe-backlink:v1 -->
