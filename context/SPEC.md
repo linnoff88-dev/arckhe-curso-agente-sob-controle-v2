@@ -18,8 +18,8 @@ e começa a ligar agentes em e-mail, agenda, planilha, WhatsApp e pagamento. Nun
 - **Módulo:** `curso/trilha1/modulo-1-1.html` (718 linhas).
 - **Índice de trilha:** `curso/trilha1/index.html`.
 
-Copie do modelo EXATAMENTE (byte a byte): anti-FOUC, Tailwind config, link `learn.css`, **manifesto** (`data-inema-manifest`, idêntico em todas as páginas), bloco `<style>` inteiro, nav sticky inteiro (só muda qual trilha está ativa), painel de aparência, footer, scripts do fim (theme toggle, toggleTopic, modal, learn.js, ARCKHÉ AI.init).
-Troque apenas: `<title>`, link ativo da nav, breadcrumb, cores da trilha, `data-inema-*`, ids de SVG, conteúdo.
+Copie do modelo EXATAMENTE (byte a byte): anti-FOUC, Tailwind config, link `learn.css`, **manifesto** (`data-arckhe-manifest`, idêntico em todas as páginas), bloco `<style>` inteiro, nav sticky inteiro (só muda qual trilha está ativa), painel de aparência, footer, scripts do fim (theme toggle, toggleTopic, modal, learn.js, ARCKHÉ AI.init).
+Troque apenas: `<title>`, link ativo da nav, breadcrumb, cores da trilha, `data-arckhe-*`, ids de SVG, conteúdo.
 
 ### Troca de cor por trilha
 
@@ -36,21 +36,21 @@ Nav: link da trilha ativa = `text-<cor>-400 bg-<cor>-500/10` e `href="index.html
 
 ## Regras de cada módulo (checklist)
 
-- 550–800 linhas. 6 `<section id="topico-N" data-inema-topic="modulo-X-Y#topico-N">`, EXATAMENTE 6 (o manifesto diz 6).
-- Cada seção: círculo numerado grande, h2 como TAREFA ("Faça X", "Veja Y"), botão "Tenho dúvida" (`data-inema-doubt-toggle`), parágrafos com `data-inema-block="mX-Y-tN-pK"`, botão "Marcar como lido" no fim (`justify-start`).
+- 550–800 linhas. 6 `<section id="topico-N" data-arckhe-topic="modulo-X-Y#topico-N">`, EXATAMENTE 6 (o manifesto diz 6).
+- Cada seção: círculo numerado grande, h2 como TAREFA ("Faça X", "Veja Y"), botão "Tenho dúvida" (`data-arckhe-doubt-toggle`), parágrafos com `data-arckhe-block="mX-Y-tN-pK"`, botão "Marcar como lido" no fim (`justify-start`).
 - VARIEDADE: ≥2 grids ✓/✗, ≥1 timeline, ≥2 tip boxes (`bg-primary/10 border-primary/30`), tabela quando couber, ≥1 box "🆕 Novo aqui?" definindo termo na 1ª aparição, grid de 4 mini-cards "conceitos-chave" na maioria das seções, 1 box de alerta vermelho quando fizer sentido.
 - **SVG:** ≥2 SVGs inline por módulo (visual-first: cada conceito novo ganha visual). Estilo do modelo: grid de pontos, glow `stdDeviation="1.8"` só na caixa-foco, `font-family="Inter,sans-serif"`, `role="img"` + `aria-label` descritivo, `class="w-full h-auto"`, ids prefixados pelo módulo (ex.: `m23-grid`). Animação só com classes `wf-a`/`wf-flow` (já sob `prefers-reduced-motion`). Logo abaixo de cada SVG: `<p class="text-sm text-neutral-400 mb-6"><strong class="text-neutral-300">Como ler o desenho:</strong> …</p>` que ENSINA.
 - **Copy-run:** todo módulo prático tem ≥1 code box como o do tópico 5 do modelo: cabeçalho "🎯 Objetivo: …", instrução de onde colar, `<pre class="font-mono …">` com prompt/modelo REAL e completo (variáveis em `&lt;assim&gt;`), rodapé "Como verificar:".
-- 1 checagem leve (`data-inema-check="modulo-X-Y#q1"`, 3 opções) + `ARCKHÉ AI.registerCheck` no fim com explicação por opção.
-- TOC lateral (`data-inema-toc`) com os 6 tópicos, títulos curtos.
-- Meter do módulo no header (`data-inema-meter="modulo:X-Y"`, "0 de 6").
+- 1 checagem leve (`data-arckhe-check="modulo-X-Y#q1"`, 3 opções) + `ARCKHÉ AI.registerCheck` no fim com explicação por opção.
+- TOC lateral (`data-arckhe-toc`) com os 6 tópicos, títulos curtos.
+- Meter do módulo no header (`data-arckhe-meter="modulo:X-Y"`, "0 de 6").
 - Resumo final (5 ✓), "Próximo módulo", botões ← trilha / próximo →. O último módulo da trilha aponta para `../trilhaN+1/index.html` (a T5 aponta para `../../index.html`, "Voltar ao início").
 - Tom: direto, frases curtas, parágrafos de 2–4 linhas, sem coachzinho, sem emojis em excesso no texto corrido. Exemplos com Renata e Marcos.
 - Português correto com acentos. Nada em inglês se houver palavra comum em PT (use "ordem escondida", não "prompt injection" sozinho — pode citar o nome técnico uma vez entre parênteses).
 
 ## Regras do índice de trilha
 
-Copie `curso/trilha1/index.html`: header com gradiente + hero SVG (novo, do tema da trilha) + stats (Módulos, Tópicos, Duração, Nível) + meter `trilha:N`; "Mapa da trilha" (cards-âncora, subtítulo PUNCHY 3–5 palavras, emoji no título); h2 "Conteúdo detalhado"; um card por módulo com `id="modulo-X-Y" data-inema-module data-inema-track`, meter do módulo, 6 tópicos expansíveis (círculo numerado, emoji, título = MESMO título do h2 do módulo, subtítulo curto, 3 partes "O que é / Por que aprender / Conceitos-chave", `aria-expanded`/`aria-controls` → `id="tN-X-Y"` único), botões "Ver em Modal" e "Ver Completo" à esquerda; navegação ← trilha anterior / próxima trilha →; modais com iframe (um por módulo).
+Copie `curso/trilha1/index.html`: header com gradiente + hero SVG (novo, do tema da trilha) + stats (Módulos, Tópicos, Duração, Nível) + meter `trilha:N`; "Mapa da trilha" (cards-âncora, subtítulo PUNCHY 3–5 palavras, emoji no título); h2 "Conteúdo detalhado"; um card por módulo com `id="modulo-X-Y" data-arckhe-module data-arckhe-track`, meter do módulo, 6 tópicos expansíveis (círculo numerado, emoji, título = MESMO título do h2 do módulo, subtítulo curto, 3 partes "O que é / Por que aprender / Conceitos-chave", `aria-expanded`/`aria-controls` → `id="tN-X-Y"` único), botões "Ver em Modal" e "Ver Completo" à esquerda; navegação ← trilha anterior / próxima trilha →; modais com iframe (um por módulo).
 
 ## Mapa do curso (títulos dos 6 tópicos de cada módulo)
 
